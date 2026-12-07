@@ -39,7 +39,6 @@ IBM Telco Customer Churn (public sample dataset): 7,043 customers, 21 columns.
 | `churn_sql_analysis.sql` | SQL checks, clean view and 9 queries |
 | `Telecom_Churn_Analysis.xlsx` | Excel analysis with PivotTables |
 | `Telecom_Churn_Dashboard.pbix` | Power BI dashboard |
-| `screenshots/` | Dashboard, SQL results and PivotTable charts |
 
 ## Data cleaning
 11 rows had a blank `TotalCharges` value. All belong to brand-new customers with zero tenure, so the blanks were set to 0.
